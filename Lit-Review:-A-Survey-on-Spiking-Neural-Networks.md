@@ -32,16 +32,56 @@ Neurons consist of
 Dendrites and axons are connected via synapses, where neurotransmitters are released. Axons releasing neurotransmitters can either cause an increase or decrease in the downstream neuron's action potential.
 
 ### Mathematical Neuron
+This section of the paper discusses multiple mathematical models of the biological neuron. The section seemed to be missing a lot of critical information for someone totally new to the area to understand so I have supplemented the information in the survey with information from other sources.
+
 #### Hodgkin-Huxley model
 Original mathematical model of a neuron. Computationally expensive but very accurate.
 
 ![image](https://user-images.githubusercontent.com/10747067/160701217-fa000527-d38d-4c41-bb7d-7cd7a1fbf027.png)
 [source](https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model)
 
-#### Leaky Integrate-and-Fire (LIF)
-The Leaky Integrate-and-Fire model is much more commonly used. Makes some simplifications over the Hodgkin-Huxley model. Specifically, rather than modeling the ion channels in a biological neuron to accurately calculate the cell's charge, it approximates them.
+Where
 
-![image](https://user-images.githubusercontent.com/10747067/160702004-b598d763-139d-41d7-b0d2-4813e5203241.png)
-[source](https://en.wikipedia.org/wiki/Biological_neuron_model#Leaky_integrate-and-fire)
+_I_ is the total charge of the neuron.  
+_Cm_ is the capacitance of the neuron ("the amount of electric charge that must be added to an isolated conductor to raise its electric potential by one unit").  
+_Vm_ is the membrane potential which is the difference in electrical potential between the inside and outside of the neuron.  
+_Vk_ is the membrane potential at which the potassium channel has no effect (it's reversal potential).  
+_Gk_ is the conductance of the potassium channels (how much charge they can conduct).  
+_Vna_ is the membrane potential at which the sodium channel has no effect (it's reversal potential).  
+_Gna_ is the conductance of the sodium channels (how much charge they can conduct).  
+_Vl_ is the membrane potential for general charge leaking not through specific channels.  
+_Gl_ is the conductance for general charge leaking not through specific channels.
+
+##### An interpretation
+
+The first term:  
+The previous charge that the neuron had.
+
+The second term:  
+The amount of positive charge being brought in or pushed out through potassium ion channels where the difference in V determine whether charge is coming in or going out.
+
+The third term:  
+The amount of positive charge being brought in or pushed out through sodium ion channels.
+
+The fourth term:  
+The amount of positive charge being brought in or pushed out by non-ion channel means.
+
+#### Leaky Integrate-and-Fire (LIF)
+The Leaky Integrate-and-Fire model is much more commonly used. Makes some simplifications over the Hodgkin-Huxley model. Specifically, rather than modeling the ion channels in a biological neuron, it approximates their effect by incorporating them into a resistance term and a rest voltage.
+
+![image](https://user-images.githubusercontent.com/10747067/160724256-81bca73f-8372-4f7e-a772-1d14b0a37c00.png)
+
+There are two new variables we haven't seen here.
+
+_R_ represents the resistance of the cell membrane.
+_Vrest_ controls the target resting voltage of the cell in the absence of external input.
+
+#### Integrate-and-Fire (IF)
+The Integrate-and-Fire model simplifies further by removing the leaking electric charge.
+
+![image](https://user-images.githubusercontent.com/10747067/160724009-bff59966-236e-4082-b7fe-c91b22ccecde.png)
+
+#### Spike Response Model (SRM)
+
 
 **TO BE CONTINUED**
