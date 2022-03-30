@@ -82,6 +82,38 @@ The Integrate-and-Fire model simplifies further by removing the leaking electric
 ![image](https://user-images.githubusercontent.com/10747067/160724009-bff59966-236e-4082-b7fe-c91b22ccecde.png)
 
 #### Spike Response Model (SRM)
+The SRM introduces kernel functions rather than relying on differential equations to calculate the current action potential of the neuron.
+
+![image](https://user-images.githubusercontent.com/10747067/160726014-59d0b2d1-5aea-49ce-ae97-f6e7ab960c29.png)
+[source](https://en.wikipedia.org/wiki/Spike_response_model)
+
+_t f_ is the spike time of spike f 
+_n_ is a function that describes the neurons voltage during and after a spike given the time since the spike occurred. Because this trends towards zero, instead of using tf for all f, we can simplify by only looking at the most recent spike (which is what the survey paper does).
+_k_ is a function that describes the effect that an input spike would have from time s on time t.
+_I(t-s)_ is the input from time t-s on the neuron.
+
+##### An interpretation
+The first term:  
+Describes the state that the neuron would be in after it passed the firing threshold.
+
+The second term:  
+Integrates all of the input signals the neuron has ever received and their effect on the neuron.
+
+The third term:  
+The neuron's resting voltage. We can make this zero to simplify the equation which is what the survey did.
+
+#### The Izhikevich Model
+Source: https://www.izhikevich.org/publications/spikes.pdf
+
+This section is intentionally a stub. I will provide more information after reading the source paper.
+
+This model is as simple to calculate as the Integrate-And-Fire model but as accurate as the Hodgkin-Huxley Model. It was created by fitting a system of differential equations to real neuron spike trains.
+
+![image](https://user-images.githubusercontent.com/10747067/160727141-e1ddcac3-78cd-4dfd-bc86-718b9b3bee25.png)
+[source](https://medium.com/geekculture/the-izhikevich-neuron-model-fb5d953b41e5)
+
+_a_ is a hyperparameter that can tune how quickly the neuron refactors after spiking.
+_b_ is a hyperparameter that can tune how sensitive the neuron is to its inputs.
 
 
 **TO BE CONTINUED**
