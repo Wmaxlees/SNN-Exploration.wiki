@@ -5,6 +5,9 @@ This wiki tracks the ongoing exploration of SNNs (Spiking Neural Networks) by W.
 ## Lit Review
 This section contains links to all of the literature review.
 
+### Surveys
+[[Lee 2021 - A Survey on Spiking Neural Networks|Lit Review: A Survey on Spiking Neural Networks]]
+
 ### Reading List
 Simple Model of Spiking Neurons - https://www.izhikevich.org/publications/spikes.pdf  
 Proposes a mathematical neuron model that is quick to compute but also highly biologically accurate.
