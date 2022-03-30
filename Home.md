@@ -2,6 +2,12 @@
 
 This wiki tracks the ongoing exploration of SNNs (Spiking Neural Networks) by W. Max Lees.
 
+## Mathematical Models of Neurons
+### Hodgkin-Huxley Model
+A very accurate model of a spiking neuron created in 1952. Describes the dynamics of the different ion channels and for this reason is computationally expensive.
+
+[[Wiki Page|Hodgkin-Huxley Model]]
+
 ## Lit Review
 This section contains links to all of the literature review.
 
