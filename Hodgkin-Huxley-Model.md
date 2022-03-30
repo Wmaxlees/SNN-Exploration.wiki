@@ -7,7 +7,7 @@ The Hodgkin-Huxley model is a model from 1952 that describes the action potentia
 
 |Symbol|Description|
 |:----:|:---|
-|![image](https://user-images.githubusercontent.com/10747067/160759401-c1f1d4e6-c9ba-4bd8-92c9-b720b54da93d.png)|The total charge of the neuron.|
+|![image](https://user-images.githubusercontent.com/10747067/160759401-c1f1d4e6-c9ba-4bd8-92c9-b720b54da93d.png)|The input current injected into the neuron.|
 |![image](https://user-images.githubusercontent.com/10747067/160759479-d7f7b8a7-5270-4575-94ab-9553460b0a7d.png)|The capacitance of the neuron ("the amount of electric charge that must be added to an isolated conductor to raise its electric potential by one unit").|  
 |![image](https://user-images.githubusercontent.com/10747067/160759613-dc439541-191b-4ccb-adfc-118435de2ccd.png)|The membrane potential which is the difference in electrical potential between the inside and outside of the neuron.|
 |![image](https://user-images.githubusercontent.com/10747067/160759793-0cd4bff2-d385-48d2-8488-7d1af0fa9f0f.png)|The membrane potential at which the potassium channel has no effect (it's reversal potential).|
